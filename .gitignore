@@ -40,3 +40,9 @@ Thumbs.db
 .actrc*
 
 __pycache__/
+# Env files and keys
+.env
+.env.local
+.env.*
+*.pem
+*.key
